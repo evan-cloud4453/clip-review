@@ -318,7 +318,7 @@ function paintNow() {
 }
 function follow() {
   if (V.v !== 'gap') return;
-  const c = clipOf(V.c), t = video.currentTime + 0.05;
+  const c = clipOf(V.c), t = video.currentTime + 0.35;
   let n = 1;
   c.lines.forEach(([s], i) => { if (s <= t) n = i + 1; });
   if (n === nowLine) return;
@@ -429,7 +429,7 @@ const ACT = {
   'open-gap': b => { const c = clipOf(b.dataset.c); tab = 'gap'; go({ v: V.v === 'home' && gDone(c) && !cFull(c) ? 'clip' : 'gap', c: c.id }); },
   'open-q': b => openQ(b.dataset.c, b.dataset.i === undefined ? undefined : +b.dataset.i),
   result: () => go({ v: 'result' }),
-  say: b => { held = 0; seek(+b.dataset.t - 1); },
+  say: b => { held = 0; seek(+b.dataset.t - 0.3); },
   mark: b => toggleLine(+b.dataset.n),
   'mark-now': () => toggleLine(nowLine),
   'gap-done': async () => {
