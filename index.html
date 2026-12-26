@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1B33">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src blob:; object-src 'none'; base-uri 'none'">
+<title>영상 문항 검수</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header id="top" hidden></header>
+<div id="player" hidden>
+  <video playsinline controls preload="auto"></video>
+  <div class="cover" hidden>
+    <strong>소리만 듣는 중</strong>
+    <button type="button" data-act="cover-play">재생</button>
+    <span id="cover-time"></span>
+  </div>
+  <div class="load" hidden></div>
+</div>
+<main id="main"><p class="center">여는 중입니다.</p></main>
+<footer id="foot" hidden></footer>
+<div id="zoom" hidden><button type="button" data-act="zoom-close" aria-label="닫기">닫기</button><div><img alt=""></div></div>
+<dialog id="ask"><p></p><div></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="config.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
